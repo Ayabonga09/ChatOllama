@@ -1,0 +1,760 @@
+{
+    "predictions": [
+        {
+            "Booking ID": "pjYOq5D6LDxtZfRMWwui",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer Meeting",
+            "Venue": "DC1010",
+            "day_of_week": 4,
+            "month": 9,
+            "event_duration": 60
+        },
+        {
+            "Booking ID": "fhPMmCGCzavPuOruwqPA",
+            "Predicted_Status": "confirmed",
+            "Event Name": "CRC Takeover - Revival Night",
+            "Venue": "BC0202",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "uwuxcnYrpM8xvEhHfidq",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Acts Wednesday ",
+            "Venue": "Ab0402",
+            "day_of_week": 2,
+            "month": 7,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "AsDT4oGBXwAkxJpq942G",
+            "Predicted_Status": "confirmed",
+            "Event Name": "ACTS Wednesday Service",
+            "Venue": "BC0209",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "usaK2XMbEWPKVAJ6otVN",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service",
+            "Venue": "DC1010",
+            "day_of_week": 6,
+            "month": 5,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "ZIRYURQ629f6b2fPuQY9",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "BC0305",
+            "day_of_week": 6,
+            "month": 6,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "A5JPbauM4xSwqfLjSMlh",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday Service",
+            "Venue": "DB0001 ",
+            "day_of_week": 6,
+            "month": 8,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "KQUQJBsjd7LmquahKCO2",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 7,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "E2s3p8SbsRfgTAo5Vkbo",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1012",
+            "day_of_week": 2,
+            "month": 5,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "mSQFc09nLqGfL0x9LIli",
+            "Predicted_Status": "cancelled",
+            "Event Name": "Movie Night ",
+            "Venue": "Mansfield Hall",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "RO78e04MDmghpQvIzH7F",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "J4dAd8hZ4sdVPUihQ6rG",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Studying ",
+            "Venue": "DB0001",
+            "day_of_week": 1,
+            "month": 7,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "mH4ngVBR8u6VMjgnvHnl",
+            "Predicted_Status": "confirmed",
+            "Event Name": "The Experience Service",
+            "Venue": "DC1010",
+            "day_of_week": 6,
+            "month": 7,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "dH7M55rPkuAwwlB73f7i",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Woman's Month Celebration",
+            "Venue": "Riston Hall",
+            "day_of_week": 0,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "EUxbaiBEjFFc1dgab5bq",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Rehearsal ",
+            "Venue": "BC0305",
+            "day_of_week": 2,
+            "month": 7,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "4WMTxFfDrgc05DEJhl2K",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer and Worship ",
+            "Venue": "Ritson Campus DC1010",
+            "day_of_week": 3,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "LDPKDVImJsvWaF9gkmDW",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "BC0305",
+            "day_of_week": 6,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "l8tA39IYWHN68JtmFhZF",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1012",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "G3afo4M2CLFmWDgzVo9j",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "BC0203",
+            "day_of_week": 6,
+            "month": 7,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "CFnquBm85vBqcktMJOvB",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Rehearsal ",
+            "Venue": "AB0609",
+            "day_of_week": 1,
+            "month": 6,
+            "event_duration": 90
+        },
+        {
+            "Booking ID": "t2GuKfLIA6BJVdJQELnz",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer Session ",
+            "Venue": "BC026",
+            "day_of_week": 3,
+            "month": 9,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "kvbATalEbOelYFrDHpSp",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Wednesday Service ",
+            "Venue": "BC0202 ",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "tzgFpp0CfOGCySGb2jfV",
+            "Predicted_Status": "confirmed",
+            "Event Name": "The Men Carve - 80s FLASHBACKS Rewind, Relive, Repeat",
+            "Venue": "Riston Hall",
+            "day_of_week": 5,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "ksawxhiXfiaWQiRSaRp2",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1012",
+            "day_of_week": 2,
+            "month": 5,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "RfACpSAeCYMmgU4EzLMx",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Members Induction",
+            "Venue": "DB0001",
+            "day_of_week": 5,
+            "month": 5,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "IGKYCcfE8lqx8qWbhsVi",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Well being of students",
+            "Venue": "DC1013",
+            "day_of_week": 2,
+            "month": 7,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "4SXH7kpuipcgMJDhVlzi",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer",
+            "Venue": "DC1010",
+            "day_of_week": 4,
+            "month": 9,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "ZI3n5wufbHn6KPtehewu",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Manifesto presentation",
+            "Venue": "Mansfield hall",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "TOJ9gYq9NoEuztu7gaC1",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Rehearsal ",
+            "Venue": "BC0305",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "mCNj1lwGJPTAbC7lFq0f",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Joshua Generation Worship Practic",
+            "Venue": "BC0203",
+            "day_of_week": 5,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "HmpNW1OU0E3Q5jLp02Fl",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Tuesday night Service ",
+            "Venue": "DB0001 ",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "Ybr6ThoopjvcmUj27zOx",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1013",
+            "day_of_week": 0,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "MBqm7Sk0HE2MRXQzv3wI",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Tuesday Worship night ",
+            "Venue": "DB0001 ",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "qXhFO0ygdjBzzrnle2Qd",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "BC0213",
+            "day_of_week": 3,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "POczxhEOyzMy2yN8Aw0j",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DB0002A",
+            "day_of_week": 2,
+            "month": 7,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "MmHEhQhuXcn5YcnK8W1K",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Wednesday Service ",
+            "Venue": "BC0202 ",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "GuFn20uSem7440qEcUYF",
+            "Predicted_Status": "confirmed",
+            "Event Name": "JGen Worship practice ",
+            "Venue": "BC0203",
+            "day_of_week": 5,
+            "month": 6,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "qrAmQxnzO9Duglf4J07b",
+            "Predicted_Status": "confirmed",
+            "Event Name": "CRC Takeover - Revival Night",
+            "Venue": "Cane Growers Hall - ML Sultan",
+            "day_of_week": 2,
+            "month": 6,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "qLGsItgdJhs7vRL3OpTu",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Wednesday service ",
+            "Venue": "BC0202 ",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "Ry21Ltdl6HbWfIs6ha2b",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible study ",
+            "Venue": "DC1013",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "KHaTUwjHsL7cW3cZzTwp",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible study",
+            "Venue": "BC0213",
+            "day_of_week": 3,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "O0Zs3KRaTy1LMafk5ZCZ",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer Session",
+            "Venue": "BC0203",
+            "day_of_week": 3,
+            "month": 7,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "YjY0XMWdn5GpG1Yt9O76",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Practice ",
+            "Venue": "DC1013",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "Nes13BsiBMGnUQoPoFhp",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "nGBy1wofLxSgGOj2AqPr",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "TP8SlFWWvNAgW7UyFm3h",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "BC0213",
+            "day_of_week": 0,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "tBGvD86sY0DpvvgbKje9",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "DB0001 ",
+            "day_of_week": 6,
+            "month": 9,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "UXeDd3KOQoN7wrR6eZxW",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer Session",
+            "Venue": "BC0216",
+            "day_of_week": 3,
+            "month": 9,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "3nTXwi6fwvokX5awTuZT",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "DB0001",
+            "day_of_week": 6,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "942CRNe0dCbKJ7HVXPi4",
+            "Predicted_Status": "confirmed",
+            "Event Name": "The Experience Service",
+            "Venue": "BC026",
+            "day_of_week": 6,
+            "month": 5,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "ZcW1rJEOaMzTx8IWzJYZ",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer and Worship ",
+            "Venue": "DC1013",
+            "day_of_week": 3,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "INKLX7rD4CuyqH1tKPa6",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Wednesday service",
+            "Venue": "DB0001",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "myxwlH7aLbPWCtKrBAHQ",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1012",
+            "day_of_week": 0,
+            "month": 5,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "p2V8ke9nOScjy8sAPgO5",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Rehearsal ",
+            "Venue": "BC0305",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "FPMPaVS4Lx2qhVdbuxqq",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible verse",
+            "Venue": "DC1013",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "rlahEwurbGaXC8LyYucV",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "BC0305",
+            "day_of_week": 6,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "OmEqN4tZJPZSWtWGPXEX",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1012",
+            "day_of_week": 2,
+            "month": 5,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "QMJGOzXnjt5kmVzhHlwy",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "Tz8PaAqlSyFLRvVMx5IN",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday Service",
+            "Venue": "DC1010",
+            "day_of_week": 6,
+            "month": 9,
+            "event_duration": 90
+        },
+        {
+            "Booking ID": "0JlCQuaiwll7a2TuXa2W",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Heritage day celebration",
+            "Venue": "DB0001 ",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "996WwxIPI9VB47u77JKu",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Dut Comedy Society celebrates 20 years of Simphiwe Shembe",
+            "Venue": "Mansfield Hall",
+            "day_of_week": 3,
+            "month": 5,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "iHqXu3nwqdjqcBrvh8n3",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Clash of Choir preparation",
+            "Venue": "DC1013",
+            "day_of_week": 1,
+            "month": 7,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "04mFxNuhtf0tzK8CcRIW",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Meeting",
+            "Venue": "DC1013",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "1AihYnuJwENA7gjALVzq",
+            "Predicted_Status": "confirmed",
+            "Event Name": "ACTS Wednesday Service",
+            "Venue": "BC0226",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "243S76BGD5qVvODVQ6sd",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "BC0305",
+            "day_of_week": 6,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "3L8UEFWlAmZnsJCVpT86",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Rehearsal ",
+            "Venue": "BC0305",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "OoCIf1I9tOzNQyUMtyig",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Social Service",
+            "Venue": "Indian Cane Growers",
+            "day_of_week": 6,
+            "month": 6,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "rmGjVfWGAh0tL8s1338r",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service ",
+            "Venue": "DC1013",
+            "day_of_week": 6,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "bbld2UWYoj6k4VAUZQi8",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Wednesday service",
+            "Venue": "DB0001",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "zlaj70e9hKZ3UXUTkTKc",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1013",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "5ANoZ66lQJp4FiwJSBLi",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer and Worship ",
+            "Venue": "Ritson Campus DC1010",
+            "day_of_week": 3,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "O5m9ehtCQ3iO38aBJzud",
+            "Predicted_Status": "confirmed",
+            "Event Name": "ACTS Practise",
+            "Venue": "BC0226",
+            "day_of_week": 3,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "IRkOMATVYibdVV0c5y6T",
+            "Predicted_Status": "confirmed",
+            "Event Name": "The Sunday Experience",
+            "Venue": "DC1012",
+            "day_of_week": 6,
+            "month": 5,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "yemHj384FJ8NrSa6xcLr",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "HCCCOno3ZHv9BR3O0jWM",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service",
+            "Venue": "DB0001 ",
+            "day_of_week": 1,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "PEZVqm1MI4vGObXgEJdw",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer Session",
+            "Venue": "BC0203",
+            "day_of_week": 3,
+            "month": 7,
+            "event_duration": 120
+        },
+        {
+            "Booking ID": "kDbFXAbh3tdbsDzufDqe",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Sunday service",
+            "Venue": "DC1013",
+            "day_of_week": 6,
+            "month": 7,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "95TZO3sbgHJRUkjET1Qp",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Bible Study",
+            "Venue": "DC1012",
+            "day_of_week": 2,
+            "month": 8,
+            "event_duration": 150
+        },
+        {
+            "Booking ID": "Dsklp2KC4bpGbRWAd3qy",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Joshua Generation Worship Practic",
+            "Venue": "BC0203",
+            "day_of_week": 5,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "CKUAzbPFnZ7hc7qJydpz",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Prayer and Worship ",
+            "Venue": "DC1013",
+            "day_of_week": 3,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "NDZIXg6J0r9oZuHNgMgC",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Worship night",
+            "Venue": "DB0001",
+            "day_of_week": 1,
+            "month": 8,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "TOrqWiQe1Nti5kd2le96",
+            "Predicted_Status": "confirmed",
+            "Event Name": "ACTS Wednesday service",
+            "Venue": "BC0226",
+            "day_of_week": 2,
+            "month": 9,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "maMTc6VLcp1YtA6qy7VZ",
+            "Predicted_Status": "confirmed",
+            "Event Name": "MethSSoc Worship Tuesday",
+            "Venue": "BC0213",
+            "day_of_week": 1,
+            "month": 5,
+            "event_duration": 180
+        },
+        {
+            "Booking ID": "dPl7vNhEdUYQS8NUdl4l",
+            "Predicted_Status": "confirmed",
+            "Event Name": "Wednesday service",
+            "Venue": "DB0001",
+            "day_of_week": 2,
+            "month": 7,
+            "event_duration": 150
+        }
+    ]
+}
